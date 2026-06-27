@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open City Six Prototype</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game"></canvas>
+
+      <section id="hud" aria-live="polite">
+        <div class="topbar">
+          <div class="brand">
+            <span class="brand-mark"></span>
+            <span>Open City Six</span>
+          </div>
+          <div id="stars" class="stars" aria-label="wanted level"></div>
+          <div class="stat-strip">
+            <span id="cash">$0</span>
+            <span id="health">100 HP</span>
+            <span id="mode">On Foot</span>
+          </div>
+        </div>
+
+        <div class="mission-panel">
+          <span class="panel-label">Mission</span>
+          <strong id="mission-title">Downtown Courier</strong>
+          <p id="mission-text">Reach the blue marker to start your first job.</p>
+          <div class="progress">
+            <span id="progress-fill"></span>
+          </div>
+        </div>
+
+        <canvas id="minimap" width="180" height="180" aria-label="city minimap"></canvas>
+
+        <div class="controls-panel">
+          <span><kbd>WASD</kbd> move / drive</span>
+          <span><kbd>Shift</kbd> sprint / boost</span>
+          <span><kbd>E</kbd> enter / exit</span>
+          <span><kbd>Space</kbd> brake</span>
+          <span><kbd>R</kbd> reset</span>
+        </div>
+
+        <div class="touch-controls" aria-label="touch controls">
+          <div class="touch-pad">
+            <button data-touch="KeyW" aria-label="forward">↑</button>
+            <button data-touch="KeyA" aria-label="left">←</button>
+            <button data-touch="KeyS" aria-label="back">↓</button>
+            <button data-touch="KeyD" aria-label="right">→</button>
+          </div>
+          <div class="touch-actions">
+            <button data-touch="ShiftLeft" aria-label="boost">⚡</button>
+            <button data-touch="Space" aria-label="brake">●</button>
+            <button data-tap="KeyE" aria-label="enter exit">↗</button>
+          </div>
+        </div>
+
+        <div id="toast" class="toast is-visible">Find a car, take the wheel, and follow the marker.</div>
+      </section>
+    </main>
+  </body>
+</html>

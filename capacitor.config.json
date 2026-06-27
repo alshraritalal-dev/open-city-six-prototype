@@ -1,0 +1,8 @@
+{
+  "appId": "com.yazeyd.opencitysix",
+  "appName": "Open City Six",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
